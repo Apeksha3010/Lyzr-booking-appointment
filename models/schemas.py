@@ -34,3 +34,13 @@ class BookingResponse(BaseModel):
     status: str
     confirmation_code: str
     details: dict
+
+
+# Chat API Schemas
+class ChatRequest(BaseModel):
+    session_id: str
+    message: str
+
+
+class ChatResponse(BaseModel):
+    response: str
